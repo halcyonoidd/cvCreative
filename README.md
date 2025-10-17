@@ -1,27 +1,87 @@
-# 📄 Modern Creative CV / Resume
+# 💼 Creative CV – Agri Azzukhruf
 
-This project is a highly stylized and responsive single-page Curriculum Vitae (CV) for **Agri Azzukhruf**, an Informatics Engineering Student. It is designed to showcase professional details in a modern, engaging, and print-friendly format, serving as a static, professional web presence.
+**Creative CV** is a modern, responsive digital resume built using **HTML** and **CSS**, designed to showcase personal profiles, skills, education, and achievements in a clean and visually appealing layout.  
+It provides a professional yet elegant way to present your personal portfolio or CV online.
 
-## ✨ Design & Features
+---
 
-* **Contemporary Aesthetic:** Features a dark-themed design (`--bg-light: rgb(25, 25, 62);`) with vibrant blue and green gradient accents (`--accent: #3498db;`), giving it a professional yet creative look.
-* **Two-Column Layout:** A clear, modern separation between the primary content (`main`) and the sidebar (`aside`) for Contact and Skills, ensuring excellent readability and organization.
-* **Detailed Skills Breakdown:** Includes dedicated, well-organized sections for both **Technical Skills** (e.g., HTML, CSS, JavaScript) and **Soft Skills** (e.g., Leadership, Communication).
-* **Interactive Links:** Features a dedicated **"View All Certificates"** button with a sleek hover animation and gradient background, linking directly to a Google Drive folder for verification.
-* **Professional Content:** Clearly organized sections for Education, Experience (e.g., AIESEC Talent Analytics Intern), and a comprehensive list of Workshops/Courses.
-* **Pure Front-End:** Built entirely using standard HTML and custom CSS, with no external JavaScript dependencies, ensuring fast loading and simplicity.
+## 🌟 Features
 
-## 🛠️ Technology Stack
+### 🧑‍💻 Personal Profile
+- Displays a professional profile photo, full name, and career title.
+- Includes a concise **summary section** that highlights academic background, work ethic, and aspirations.
 
-* **HTML5** (Semantic structure and content)
-* **Custom CSS3** (`cvKreatif.css` for all styling, including variables, gradients, shadows, and subtle animations).
-* **Font Awesome** (Icons for contact details and links, enhancing visual appeal).
+### 📞 Contact Information
+- Contains essential contact details such as:
+  - 📧 Email  
+  - 📱 Phone number  
+  - 📍 Location  
+  - 🔗 LinkedIn profile  
+- Icons are styled using **Font Awesome** for a modern look.
 
-## ⚙️ How to Run
+### ⚙️ Skills Section
+Split into two categories:
+1. **Technical Skills** – Microsoft Office, Google Workspace, HTML, CSS, Git, Visual Studio Code.  
+2. **Soft Skills** – Communication, Teamwork, Problem-solving, Critical Thinking, and more.
 
-1.  **Clone the Repository:**
-    ```bash
-    git clone [https://github.com/halcyonoidd/cvCreative]
-    ```
-2.  **View the CV:**
-    Simply open the `cvKreatif.html` file in any modern web browser.
+### 🎓 Education
+Lists academic history with:
+- Institution name  
+- Study period  
+- Major or program  
+- GPA or academic achievements  
+
+### 🧠 Experience
+Highlights professional or internship experiences with:
+- Position title  
+- Organization name  
+- Duration and description of responsibilities  
+
+### 🏆 Workshops & Courses
+Showcases attended events, training, and workshops to emphasize continued learning and growth.
+
+### 📜 Certificates
+Provides a link to view all certificates via **Google Drive**, allowing employers to verify credentials instantly.
+
+### 🎨 Modern Design
+- Clean, two-column layout (sidebar + main content)
+- Subtle animations and hover effects for interactivity
+- Soft color gradients and elegant typography
+- Fully **responsive** across all screen sizes (desktop, tablet, mobile)
+
+---
+
+## 🖥️ Tech Stack
+
+| Technology | Purpose |
+|-------------|----------|
+| **HTML5** | Structure and content layout |
+| **CSS3** | Styling, layout design, and animations |
+| **Font Awesome** | Icons for contact and visual enhancement |
+| **Google Fonts (Segoe UI)** | Clean and professional typography |
+
+---
+
+## 📂 Project Structure
+```
+cv-kreatif/
+│
+├── cvKreatif.html # Main HTML file (structure of the CV)
+├── cvKreatif.css # Styling and layout
+├── image/
+│ └── fotoAgri.jpg # Profile picture
+└── README.md # Project documentation
+```
+---
+
+## 🚀 How to Run the Project
+
+1. **Clone this repository**
+   ```bash
+   git clone https://github.com/your-username/cv-kreatif.git
+2. **Navigate to the project directory**
+   ```bash
+   cd cv-kreatif
+3. **Open the website**
+   Simply open the file cvKreatif.html in your preferred web browser.
+   (No installation or server setup is required.)
